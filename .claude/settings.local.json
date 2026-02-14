@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(where:*)",
+      "Bash(echo:*)",
+      "Bash(python3 -m pip install:*)",
+      "Bash(py -m pip install:*)",
+      "Bash(py -c:*)",
+      "Bash(cd:*)",
+      "Bash(py:*)",
+      "WebFetch(domain:www.espn.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.unitedrugby.com)",
+      "Bash(python -c:*)",
+      "Bash(ollama ps:*)",
+      "Bash(ollama pull:*)",
+      "Bash(dir:*)",
+      "Bash(python3:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell:*)",
+      "Bash(uv run:*)",
+      "Bash(head:*)",
+      "Bash(done)"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "train_mae": 0.39483988202148196,
+  "test_mae": 0.6989603251725481,
+  "train_rmse": 0.4999514268828689,
+  "test_rmse": 0.921560665601062,
+  "train_r2": 0.924052892924263,
+  "test_r2": 0.7865926720063049,
+  "model_type": "ensemble",
+  "n_train": 668,
+  "n_test": 168,
+  "n_features": 102,
+  "baseline_mae": 1.5036355859709152,
+  "improvement_vs_baseline": 53.515311043851014,
+  "weights": {
+    "xgb": 0.5651854376254808,
+    "ridge": 0.4348145623745192
+  },
+  "feature_importance": [
+    {
+      "feature": "meters_run",
+      "importance": 0.41188789553450905
+    },
+    {
+      "feature": "total_lineouts",
+      "importance": 0.3640530010298033
+    },
+    {
+      "feature": "22m_conversion_opp",
+      "importance": 0.3622084109363935
+    },
+    {
+      "feature": "22m_conversion",
+      "importance": 0.3092254876646066
+    },
+    {
+      "feature": "lineouts_won",
+      "importance": 0.26897381523052677
+    },
+    {
+      "feature": "runs_opp",
+      "importance": 0.25836751796759866
+    },
+    {
+      "feature": "22m_entries_opp",
+      "importance": 0.25477549373805264
+    },
+    {
+      "feature": "territory",
+      "importance": 0.25362585929213377
+    },
+    {
+      "feature": "total_lineouts_opp",
+      "importance": 0.24504204142877553
+    },
+    {
+      "feature": "kicks_from_hand_opp",
+      "importance": 0.23776742664949946
+    },
+    {
+      "feature": "lineouts_won_opp",
+      "importance": 0.2302809686479123
+    },
+    {
+      "feature": "22m_entries",
+      "importance": 0.2081299309321037
+    },
+    {
+      "feature": "rucks_total_opp",
+      "importance": 0.2063345280788979
+    },
+    {
+      "feature": "clean_breaks",
+      "importance": 0.19522142261421338
+    },
+    {
+      "feature": "kicks_from_hand",
+      "importance": 0.1835329971217966
+    }
+  ]
+}
